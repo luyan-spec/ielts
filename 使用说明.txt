@@ -1,0 +1,12 @@
+雅思备考站 · 部署说明
+
+这是一个纯静态网站，不需要后台和数据库。
+
+1. 把整个 ielts-site 文件夹上传到任意静态网站托管服务，例如 GitHub Pages、Gitee Pages、Netlify、Vercel，或者自己的服务器。
+2. 通过网址打开 index.html。
+   注意：不要直接双击本地的 index.html 打开，否则词库和题库加载不出来。
+   在自己电脑上预览：进入这个文件夹，运行 python3 -m http.server，然后浏览器打开 http://localhost:8000
+3. 每个人的学习进度只保存在自己的浏览器里，互不影响。
+
+词库数据来自 ECDICT（MIT 许可），许可文本见 data/ECDICT-LICENSE.txt。
+阅读、听力模考，写作、口语题目和范文均为原创练习内容，不是官方真题。
